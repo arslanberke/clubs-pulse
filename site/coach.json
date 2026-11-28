@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1795889302,
+ "updated": 1795892981,
  "aiError": "RuntimeError: gemini-flash-latest HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
  "players": {
   "Clandestinoooo": {
@@ -53,29 +53,30 @@
    "updated": 1795860639
   },
   "Qatadria": {
-   "summary": "En büyük eksiğin gol: Disruptor'lara göre %100 geride.",
+   "summary": "Pozisyon disiplinin ve top kesme sezgin gayet yerinde ama kontrolsüz tackle hamlelerin ve son maçlarda artan top kayıpların seni zorluyor.",
    "dont": [
-    "Pozisyonu harcayan acele vuruşlar yapma. (Gol: maç başı 0, Disruptor ortalaması 0.1)",
-    "Ceza sahasında topu tutma. (Asist: maç başı 0, Disruptor ortalaması 0.3)"
+    "Maç başı 3.7 kaybedilen tackle ve 2.0 tehlikeli müdahale ortalaman var, her pozisyonda kontrolsüzce topa dalmayı bırak.",
+    "Son 5 maçta maç başı 2.0'ye çıkan top kayıplarını ve özellikle kendi sahandaki 0.8 kaybı durdurmalısın.",
+    "Genel ortalamandaki 0.3 ara pas seviyesinde kalıp hücumda tamamen çekingen oynama."
    ],
    "do": [
-    "Kaleciyle karşı karşıyayken plase vur.",
-    "Daha iyi pozisyondaki arkadaşa son pası ver.",
-    "Forvet koşuya çıkınca ara pası dene."
+    "Topu kaparken kayarak girmek yerine ayakta kalarak açıyı kapatmayı dene.",
+    "Son 5 maçta 0.8'e çıkardığın ara pas denemelerine devam ederek takımı dikine hücuma çıkar.",
+    "Kendi yarı sahanda risk almayıp pasını tek topla boştaki arkadaşına aktar."
    ],
    "keep": [
-    "'Topu kullan' uyarısı güçlü yanın (Disruptor'lardan %84 iyi), böyle devam.",
-    "Top kaybı güçlü yanın (Disruptor'lardan %52 iyi), böyle devam."
+    "Maç başı 2.5 pas arası ve 1.5 kazanılan tackle ile arketipinin üstünde bir savunma sezgisine sahipsin, buna devam et.",
+    "Pozisyonunu terk etmeme konusundaki disiplinin (maç başı sadece 4.7 pozisyon dışı kalma) çok başarılı."
    ],
-   "night": "19 maçta ortalama 6.8 puan, 0 gol 0 asist.",
-   "source": "rules",
-   "model": null,
+   "night": "Son gece çıktığın 19 maçta 6.8 puan ortalaması yakalasan da gol ve asist katkısı veremedin, savunmadaki enerjini hücum geçişlerine de yansıtmalısın.",
+   "source": "ai",
+   "model": "gemini-flash-latest",
    "hash": "d13c0674994f",
    "n": 19,
    "arch": "Disruptor",
    "pos": "Orta saha",
    "nightStart": 1795803129,
-   "updated": 1795889302
+   "updated": 1795892960
   },
   "TandemFelixx": {
    "summary": "Creator rolüne göre hücumda fazla garantici kalsan da top kaybetmeme becerin ve son maçlardaki skor katkınla gelişim gösteriyorsun.",
@@ -102,29 +103,28 @@
    "updated": 1793923328
   },
   "guppercan": {
-   "summary": "En büyük eksiğin gol: Magician'lara göre %29 geride.",
+   "summary": "Magician forvet olarak pozisyon disiplinin ve hava topların çok iyi olsa da %58 şut isabetin ve son maçlardaki hücum kısırlığın can sıkıyor.",
    "dont": [
-    "Pozisyonu harcayan acele vuruşlar yapma. (Gol: maç başı 0.6, Magician ortalaması 0.8)",
-    "Kötü açıdan ve uzaktan şut çekme. (Şut isabeti %: maç başı 57.9, Magician ortalaması 75.1)"
+    "Zorlama açılardan acele vuruşlar yaparak genelindeki %58 şut isabetini aşağı çekme.",
+    "5 maçlık dar örneklemde gördüğümüz maç başı 4.8 top kaybına dikkat et, topu ayağında gereğinden fazla tutma."
    ],
    "do": [
-    "Kaleciyle karşı karşıyayken plase vur.",
-    "Bir pas daha yap, ceza sahasında açı bulunca vur.",
-    "Asisti yapacak arkadaşa ver, ön pası hazırla."
+    "Son dönemde 1.2 şuta kadar geriledin, ceza sahasında daha fazla sorumluluk alıp bitirici pozisyon ara.",
+    "Genel ortalamandaki 16.2 dribbling seviyene geri dönüp topla dikine giderek savunma dengesini boz."
    ],
    "keep": [
-    "Hava topu güçlü yanın (Magician'lardan %47 iyi), böyle devam.",
-    "Pozisyon dışı güçlü yanın (Magician'lardan %19 iyi), böyle devam."
+    "Maç başı 1.3 hava topu kazanarak diğer Magician forvetlerin belirgin şekilde önündesin, bu üstünlüğü koru.",
+    "Pozisyon dışı kalma sayını maç başı 7.6 seviyesinde tutarak mevkiine sadık kalıyorsun, aynen devam."
    ],
-   "night": "13 maçta ortalama 6.8 puan (normalde 7.4), 7 gol 4 asist. 2. asist normalinden kötüydü (0.1, normalde 0.3).",
-   "source": "rules",
-   "model": null,
+   "night": "Son gece 13 maçta 6.8 puanla normalinin altında kalsan da top kaybını 2.9'a düşürüp %75 şut isabeti yakalaman toparlandığını gösteriyor.",
+   "source": "ai",
+   "model": "gemini-flash-latest",
    "hash": "b092271701d9",
    "n": 105,
    "arch": "Magician",
    "pos": "Forvet",
    "nightStart": 1795803129,
-   "updated": 1795889302
+   "updated": 1795892980
   },
   "nycelia": {
    "summary": "En büyük eksiğin kaybedilen tackle: Magician'lara göre %48 geride.",
@@ -149,7 +149,7 @@
    "arch": "Magician",
    "pos": "Orta saha",
    "nightStart": 1795803129,
-   "updated": 1795889302
+   "updated": 1795892981
   },
   "rljer": {
    "summary": "En büyük eksiğin pozisyon dışı: Target'ların 3.2 katı.",
@@ -174,7 +174,7 @@
    "arch": "Target",
    "pos": "Forvet",
    "nightStart": 1795803129,
-   "updated": 1795889302
+   "updated": 1795892981
   }
  }
 }
