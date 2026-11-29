@@ -1,7 +1,7 @@
 {
  "v": 2,
- "updated": 1795930003,
- "aiError": "RuntimeError: gemini-flash-latest HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+ "updated": 1795941571,
+ "aiError": "RuntimeError: gemini-flash-latest HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.8-flash HTTP 503: This model is currently experiencing high demand. Spikes in demand ",
  "players": {
   "Clandestinoooo": {
    "summary": "Disruptor olmana rağmen savunma yerine hücuma ağırlık vermişsin; yaratıcılığın harika ama orta sahada pozisyonunu çok sık kaybediyorsun.",
@@ -127,29 +127,30 @@
    "updated": 1795892980
   },
   "nycelia": {
-   "summary": "En büyük eksiğin kaybedilen tackle: Magician'lara göre %48 geride.",
+   "summary": "Bir Magician olarak hücumda ve bitiricilikte ligin çok önündesin ama düşük pas yüzden ve savunmadaki kontrolsüz hamlelerin seni aşağı çekiyor.",
    "dont": [
-    "Her topa dalarak girme. (Kaybedilen tackle: maç başı 5, Magician ortalaması 3.4)",
-    "Topu ayağında bekletme. ('Topu kullan' uyarısı: maç başı 2.1, Magician ortalaması 1.6)"
+    "Zorlama ara paslar deneyerek maç başı 4.7 başarısız ileri pas yapma ve pas yüzdeni %69 seviyesine düşürme.",
+    "Gereksiz yere kayarak veya acele hamle yaparak maç başı 5.0 tackle kaybetme.",
+    "Topu ayağında fazla tutup maç başı 2.1 kez 'topu kullan' uyarısı alacak kadar tempoyu düşürme."
    ],
    "do": [
-    "Önünü kapat, rakip topu açınca müdahale et.",
-    "Topu alınca hemen karar ver: pas, şut ya da boş alana sür.",
-    "İleri pas kapalıysa yana ya da geriye ver, oyunu yeniden kur."
+    "Son 5 maçlık dar örneklemde 7.6'ya fırlayan pozisyon dışı kalma hatanı düzeltip orta sahadaki dengeni koru.",
+    "Daha net ve garanti pas opsiyonlarını değerlendirerek pas isabetini arketip standardı olan %77 düzeyine yaklaştır.",
+    "Savunmada hemen topa atlamak yerine rakibin pas açılarını kapatıp yerini kaybetmemeye odaklan."
    ],
    "keep": [
-    "Gol güçlü yanın (Magician'lardan %78 iyi), böyle devam.",
-    "Şut isabeti güçlü yanın (Magician'lardan %48 iyi), böyle devam."
+    "%81 gibi inanılmaz bir şut isabeti ve maç başı 0.8 golle ceza sahası çevresindeki müthiş bitiriciliğin.",
+    "Maç başı 7.1 ara pasla hücumda sürekli tehdit üretip kilit pas arama vizyonun."
    ],
-   "night": "20 maçta ortalama 7.4 puan (normalde 7.8), 12 gol 11 asist. Interception normalinden kötüydü (0.7, normalde 1.2).",
-   "source": "rules",
-   "model": null,
+   "night": "Son gece oynadığın 20 maçta 12 gol ve 11 asist üreterek skora katkı versen de 7.4 ortalama puanla normalin olan 7.8'in biraz gerisinde kaldın.",
+   "source": "ai",
+   "model": "gemini-flash-latest",
    "hash": "7f9d562ef64b",
    "n": 113,
    "arch": "Magician",
    "pos": "Orta saha",
    "nightStart": 1795803129,
-   "updated": 1795930003
+   "updated": 1795941169
   },
   "rljer": {
    "summary": "En büyük eksiğin pozisyon dışı: Target'ların 3.2 katı.",
@@ -174,7 +175,7 @@
    "arch": "Target",
    "pos": "Forvet",
    "nightStart": 1795803129,
-   "updated": 1795930003
+   "updated": 1795941571
   }
  }
 }
