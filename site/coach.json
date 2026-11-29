@@ -1,7 +1,7 @@
 {
  "v": 2,
- "updated": 1795941571,
- "aiError": "RuntimeError: gemini-flash-latest HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.8-flash HTTP 503: This model is currently experiencing high demand. Spikes in demand ",
+ "updated": 1795945247,
+ "aiError": null,
  "players": {
   "Clandestinoooo": {
    "summary": "Disruptor olmana rağmen savunma yerine hücuma ağırlık vermişsin; yaratıcılığın harika ama orta sahada pozisyonunu çok sık kaybediyorsun.",
@@ -153,29 +153,30 @@
    "updated": 1795941169
   },
   "rljer": {
-   "summary": "En büyük eksiğin pozisyon dışı: Target'ların 3.2 katı.",
+   "summary": "Hedef forvet olmana rağmen ceza sahası yerine sürekli saha içine dağılıyorsun, bitiriciliğin yüksek olsa da pozisyon sadakatin ve hava topların çok aksıyor.",
    "dont": [
-    "Topsuzken yerini bırakıp topun peşine koşma. (Pozisyon dışı: maç başı 6.4, Target ortalaması 2.0)",
-    "İlk gördüğün arkadaşa pas verme. ('Başka yere pas vermeliydin': maç başı 4.1, Target ortalaması 1.7)"
+    "Hedef forvet olduğunu unutup kanatlara veya geriye kontrolsüzce kayarak pozisyonunu kaybetme, maç başı 6.4 kez pozisyon dışı kalıyorsun.",
+    "Hücumda pas açılarını zorlayıp yanlış tercihlere yönelme, nitekim maç başı 4.1 kez başka yere pas vermen gerektiği uyarısı alıyorsun.",
+    "Top ayağındayken gereğinden fazla oyalanıp hücum temposunu düşürme."
    ],
    "do": [
-    "Mevkinde kal, rakip top kaybedince boşlukta hazır ol.",
-    "Pas öncesi sahayı tara, daha iyi pozisyondaki oyuncuyu ara.",
-    "Topun düşeceği yere erken git, gövdeyle pozisyon al."
+    "Son 5 maçlık örneklemin az olsa da maç başı 0.6 şuta kadar düşmüşsün, ceza sahasında kalıp kaleyi çok daha fazla yokla.",
+    "Fiziğini ve arketipini kullanarak ceza sahası ortalarında hava toplarına daha kararlı yüksel; maç başı 1.5 hava topu bir hedef santrafor için çok yetersiz.",
+    "Topu aldığında çevre kontrolünü erkenden yapıp en boş ve risksiz takım arkadaşına basit oyna."
    ],
    "keep": [
-    "Dribbling güçlü yanın (Target'lardan %45 iyi), böyle devam.",
-    "Top kaybı güçlü yanın (Target'lardan %22 iyi), böyle devam."
+    "Maç başı 2.6 top kaybıyla benzer forvetlere kıyasla topu ayağında gayet iyi koruyorsun.",
+    "Kaleyi gördüğünde çok etkilisin; genel %69, son gece ise %90 şut isabeti tutturdun."
    ],
-   "night": "20 maçta ortalama 7.0 puan (normalde 7.6), 11 gol 10 asist. Pozisyon dışı normalinden kötüydü (11.5, normalde 5.5).",
-   "source": "rules",
-   "model": null,
+   "night": "Son gece 20 maçta 11 gol ve 10 asist üretsen de 11.5 pozisyon dışı kalma ve maç başı 1.0 şutla kendi standardının altında kalarak 7.0 puanda kaldın.",
+   "source": "ai",
+   "model": "gemini-3.8-flash",
    "hash": "52d89e6ebb4b",
    "n": 136,
    "arch": "Target",
    "pos": "Forvet",
    "nightStart": 1795803129,
-   "updated": 1795941571
+   "updated": 1795945247
   }
  }
 }
