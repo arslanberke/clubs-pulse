@@ -1,7 +1,7 @@
 {
  "v": 2,
- "updated": 1795907544,
- "aiError": "RuntimeError: gemini-flash-latest HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+ "updated": 1795911932,
+ "aiError": "RuntimeError: gemini-3.8-flash HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
  "players": {
   "Clandestinoooo": {
    "summary": "Disruptor olmana rağmen savunma yerine hücuma ağırlık vermişsin; yaratıcılığın harika ama orta sahada pozisyonunu çok sık kaybediyorsun.",
@@ -149,7 +149,7 @@
    "arch": "Magician",
    "pos": "Orta saha",
    "nightStart": 1795803129,
-   "updated": 1795907544
+   "updated": 1795911932
   },
   "rljer": {
    "summary": "En büyük eksiğin pozisyon dışı: Target'ların 3.2 katı.",
@@ -174,7 +174,7 @@
    "arch": "Target",
    "pos": "Forvet",
    "nightStart": 1795803129,
-   "updated": 1795907544
+   "updated": 1795911932
   }
  }
 }
