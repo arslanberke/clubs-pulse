@@ -10,7 +10,7 @@ from pathlib import Path
 
 from fc_clubs_api import FC27API
 
-from ea import CLUB_ID, MATCH_TYPES, PLATFORM, convert, crests
+from ea import CLUB_ID, BrowserAPI, MATCH_TYPES, PLATFORM, convert, crests
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -144,7 +144,7 @@ if __name__ == "__main__":
     error = None
     if "--build-only" not in sys.argv:
         try:
-            fetch(FC27API(platform=PLATFORM))
+            fetch(BrowserAPI(platform=PLATFORM))
         except Exception as exc:  # keep the site up with archived data
             error = f"{type(exc).__name__}: {exc}"[:300]
             print(f"fetch failed: {error}", file=sys.stderr)

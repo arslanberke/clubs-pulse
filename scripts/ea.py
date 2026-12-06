@@ -1,7 +1,11 @@
 """Shared EA match conversion for scripts/collect.py."""
 
+from curl_cffi import requests
+from fc_clubs_api import FC27API
+from fc_clubs_api._http import build_url
 from fc_clubs_api.assets import crest_url_candidates
 from fc_clubs_api.events import decode_events
+from fc_clubs_api.exceptions import FC27ConnectionError, FC27HTTPError, FC27ResponseError
 
 CLUB_ID = "654106"
 PLATFORM = "common-gen5"
@@ -12,6 +16,25 @@ INT_FIELDS = {
     "passesmade": "passMade", "tackleattempts": "tklAtt", "tacklesmade": "tklMade",
     "mom": "mom", "redcards": "red", "saves": "saves", "secondsPlayed": "sec",
 }
+
+
+class BrowserAPI(FC27API):
+    """FC27API over curl_cffi: Akamai blocks Python's TLS fingerprint with 403 since 2026-11-28."""
+
+    def get_json(self, endpoint, params=None):
+        url = build_url(endpoint, {"platform": self.platform, **(params or {})})
+        try:
+            resp = requests.get(url, impersonate="chrome", timeout=self.timeout,
+                                headers={"referer": "https://proclubs.ea.com/", "sec-fetch-site": "same-origin"})
+        except requests.RequestsError as error:
+            raise FC27ConnectionError(f"Could not reach EA ({error}) for {url}", url) from None
+        if resp.status_code >= 400:
+            raise FC27HTTPError(resp.status_code, url)
+        try:
+            data = resp.json()
+        except ValueError:
+            raise FC27ResponseError(f"EA did not send JSON for {url}", url) from None
+        return [] if data is None else data
 
 
 def crests(details, team=None):
