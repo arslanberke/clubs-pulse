@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1795945247,
+ "updated": 1796518413,
  "aiError": null,
  "players": {
   "Clandestinoooo": {
@@ -103,80 +103,81 @@
    "updated": 1793923328
   },
   "guppercan": {
-   "summary": "Magician forvet olarak pozisyon disiplinin ve hava topların çok iyi olsa da %58 şut isabetin ve son maçlardaki hücum kısırlığın can sıkıyor.",
+   "summary": "Son dönemde harika bir pasöre dönüşüp maç başına asistini 1.0 seviyesine çıkardın ama topu ayağında fazla tuttuğun için pas isabetin %66 düzeyine geriledi.",
    "dont": [
-    "Zorlama açılardan acele vuruşlar yaparak genelindeki %58 şut isabetini aşağı çekme.",
-    "5 maçlık dar örneklemde gördüğümüz maç başı 4.8 top kaybına dikkat et, topu ayağında gereğinden fazla tutma."
+    "Ayağında topu gereğinden fazla geveleyip maç başı dribbling sayını 22.8'e, top kaybını ise 5.4'e çıkarma.",
+    "Hücumda kafana göre takılıp maç başına 9.6 kez pozisyon dışına çıkma.",
+    "Zorlama paslar deneyerek maç başına 5.4 kez yanlış adrese top gönderme."
    ],
    "do": [
-    "Son dönemde 1.2 şuta kadar geriledin, ceza sahasında daha fazla sorumluluk alıp bitirici pozisyon ara.",
-    "Genel ortalamandaki 16.2 dribbling seviyene geri dönüp topla dikine giderek savunma dengesini boz."
+    "Şut isabetini arketip ortalaması olan %75 civarına yaklaştırmak için ceza sahasında daha net açılar ara.",
+    "Topu daha erken ayağından çıkarıp pas isabetini eski normalin olan %73 seviyesine tekrar yükselt.",
+    "Son 5 maçlık dar örneklemde 0.6'ya kadar düşen hava topu etkinliğini yeniden 1.3 seviyesine çekmek için ceza sahasında doğru yer tut."
    ],
    "keep": [
-    "Maç başı 1.3 hava topu kazanarak diğer Magician forvetlerin belirgin şekilde önündesin, bu üstünlüğü koru.",
-    "Pozisyon dışı kalma sayını maç başı 7.6 seviyesinde tutarak mevkiine sadık kalıyorsun, aynen devam."
+    "Takımına maç başına 1.0 asist üreten bir oyun kurucu forvete dönüşmen harika.",
+    "Arketipinin %44 üzerinde olan genel hava topu hakimiyetini korumaya devam et."
    ],
-   "night": "Son gece 13 maçta 6.8 puanla normalinin altında kalsan da top kaybını 2.9'a düşürüp %75 şut isabeti yakalaman toparlandığını gösteriyor.",
+   "night": "Son gece çıktığın 10 maçta 11 asist ve 7.8 puan ortalamasıyla parladın fakat maç başı 4.7 top kaybı yaptığını da unutma.",
    "source": "ai",
    "model": "gemini-flash-latest",
-   "hash": "b092271701d9",
-   "n": 105,
+   "hash": "ddc5f70b57d5",
+   "n": 115,
    "arch": "Magician",
    "pos": "Forvet",
-   "nightStart": 1795803129,
-   "updated": 1795892980
+   "nightStart": 1796506640,
+   "updated": 1796518385
   },
   "nycelia": {
-   "summary": "Bir Magician olarak hücumda ve bitiricilikte ligin çok önündesin ama düşük pas yüzden ve savunmadaki kontrolsüz hamlelerin seni aşağı çekiyor.",
+   "summary": "Hücumda ve bitiricilikte sahanın mutlak yıldızısın ama pas tercihlerindeki acelecilik ve top kayıpların orta saha kontrolünü zorluyor.",
    "dont": [
-    "Zorlama ara paslar deneyerek maç başı 4.7 başarısız ileri pas yapma ve pas yüzdeni %69 seviyesine düşürme.",
-    "Gereksiz yere kayarak veya acele hamle yaparak maç başı 5.0 tackle kaybetme.",
-    "Topu ayağında fazla tutup maç başı 2.1 kez 'topu kullan' uyarısı alacak kadar tempoyu düşürme."
+    "Ayağında fazla top tutup gereksiz risk alma, genelinde 4.7 olan top kaybını son gece 6.1 seviyesine kadar çıkardın.",
+    "Savunmada kontrolsüz hamlelerle her maç ortalama 4.9 tackle kaybetme.",
+    "Oyun içinde yersiz şekilde pas istemekten kaçın, maç başına 2.2 kez aldığın 'topu kullan' uyarısı son 5 maçta 3.8'e fırladı (5 maçlık örnek az olsa da bu net bir sinyal)."
    ],
    "do": [
-    "Son 5 maçlık dar örneklemde 7.6'ya fırlayan pozisyon dışı kalma hatanı düzeltip orta sahadaki dengeni koru.",
-    "Daha net ve garanti pas opsiyonlarını değerlendirerek pas isabetini arketip standardı olan %77 düzeyine yaklaştır.",
-    "Savunmada hemen topa atlamak yerine rakibin pas açılarını kapatıp yerini kaybetmemeye odaklan."
+    "İleriye zorlama pas atmak yerine boş arkadaşını bularak genelinde %70 olan pas isabetini yükselt.",
+    "Son 5 maçta 0.0'a indirdiğin ofsayta düşen pas disiplinini sürdür.",
+    "Son gece 1.2 seviyesine çektiğin pozisyon dışı kalma disiplinini koruyup ceza sahası çevresinde doğru anı bekle."
    ],
    "keep": [
-    "%81 gibi inanılmaz bir şut isabeti ve maç başı 0.8 golle ceza sahası çevresindeki müthiş bitiriciliğin.",
-    "Maç başı 7.1 ara pasla hücumda sürekli tehdit üretip kilit pas arama vizyonun."
+    "%82 şut isabeti ve 0.8 gol ortalamanla ceza sahası çevresinde forvet gibi ölümcülsün, bu bitiriciliği aynen koru.",
+    "Maç başına 6.9 ara pas denemesiyle savunma arkasına tehdit yaratma vizyonundan vazgeçme."
    ],
-   "night": "Son gece oynadığın 20 maçta 12 gol ve 11 asist üreterek skora katkı versen de 7.4 ortalama puanla normalin olan 7.8'in biraz gerisinde kaldın.",
+   "night": "Son gece 10 maçta 13 gol, 8 asist ve 8.1 puan ortalamasıyla hücumda harikalar yarattın ama 6.1 top kaybı temposuna dikkat etmen gerek.",
    "source": "ai",
    "model": "gemini-flash-latest",
-   "hash": "7f9d562ef64b",
-   "n": 113,
+   "hash": "f8bb387b5412",
+   "n": 123,
    "arch": "Magician",
    "pos": "Orta saha",
-   "nightStart": 1795803129,
-   "updated": 1795941169
+   "nightStart": 1796506640,
+   "updated": 1796518398
   },
   "rljer": {
-   "summary": "Hedef forvet olmana rağmen ceza sahası yerine sürekli saha içine dağılıyorsun, bitiriciliğin yüksek olsa da pozisyon sadakatin ve hava topların çok aksıyor.",
+   "summary": "Arketip kıyas havuzu 8 maçla dar olsa da son dönemde bitiriciliğin yükselirken topla fazla oynaman hücum temposunu ve top kayıplarını olumsuz etkiliyor.",
    "dont": [
-    "Hedef forvet olduğunu unutup kanatlara veya geriye kontrolsüzce kayarak pozisyonunu kaybetme, maç başı 6.4 kez pozisyon dışı kalıyorsun.",
-    "Hücumda pas açılarını zorlayıp yanlış tercihlere yönelme, nitekim maç başı 4.1 kez başka yere pas vermen gerektiği uyarısı alıyorsun.",
-    "Top ayağındayken gereğinden fazla oyalanıp hücum temposunu düşürme."
+    "Top ayağındayken gereksiz oyalanıp maç başı 2.4 kez aldığın 'topu kullan' uyarısını ve 4.3 top kaybını alışkanlık haline getirme.",
+    "Uygun pozisyon bulduğunda pas vermek yerine kaleyi doğrudan zorlamaktan çekinip şut sayını maç başı 1.1 seviyesine kadar düşürme.",
+    "Hücumda aşırı serbest dolaşıp maç başı 8.9 kez pozisyon dışı kalarak forvet hattını sahipsiz bırakma."
    ],
    "do": [
-    "Son 5 maçlık örneklemin az olsa da maç başı 0.6 şuta kadar düşmüşsün, ceza sahasında kalıp kaleyi çok daha fazla yokla.",
-    "Fiziğini ve arketipini kullanarak ceza sahası ortalarında hava toplarına daha kararlı yüksel; maç başı 1.5 hava topu bir hedef santrafor için çok yetersiz.",
-    "Topu aldığında çevre kontrolünü erkenden yapıp en boş ve risksiz takım arkadaşına basit oyna."
+    "Topu ayağından daha hızlı çıkarıp maç başı 6.3 seviyesine çıkan yanlış pas tercihlerini asgariye indir.",
+    "Ceza sahasında bulduğun fırsatlarda son gece yakaladığın yüksek şut kalitesine güvenerek daha fazla şut çek."
    ],
    "keep": [
-    "Maç başı 2.6 top kaybıyla benzer forvetlere kıyasla topu ayağında gayet iyi koruyorsun.",
-    "Kaleyi gördüğünde çok etkilisin; genel %69, son gece ise %90 şut isabeti tutturdun."
+    "Kariyer genelindeki maç başı 1.5 hava topu kazanma başarınla forvetteki hava hakimiyetini çok iyi sürdürüyorsun.",
+    "Son dönemde yakaladığın %91 şut isabeti ve gol vuruşlarındaki soğukkanlılığın hücumda en büyük kozun."
    ],
-   "night": "Son gece 20 maçta 11 gol ve 10 asist üretsen de 11.5 pozisyon dışı kalma ve maç başı 1.0 şutla kendi standardının altında kalarak 7.0 puanda kaldın.",
+   "night": "Son gece 10 maçta 7 gol ve 7.7 puan ortalamasıyla etkili bir skor katkısı versen de maç başı 19.8 dripling ve 4.3 top kaybıyla oyunu gereksiz yavaşlattın.",
    "source": "ai",
-   "model": "gemini-3.8-flash",
-   "hash": "52d89e6ebb4b",
-   "n": 136,
-   "arch": "Target",
+   "model": "gemini-flash-latest",
+   "hash": "e6495a476298",
+   "n": 146,
+   "arch": "Creator",
    "pos": "Forvet",
-   "nightStart": 1795803129,
-   "updated": 1795945247
+   "nightStart": 1796506640,
+   "updated": 1796518413
   }
  }
 }
