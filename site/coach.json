@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": 1796521031,
+ "updated": 1796521357,
  "aiError": null,
  "players": {
   "Clandestinoooo": {
@@ -103,80 +103,82 @@
    "updated": 1793923328
   },
   "guppercan": {
-   "summary": "Son 5 maçlık örnek az olsa da hücumdaki etkin tavan yapmış durumda, ancak top kayıpların ve %58'lik genel şut isabetin düşündürüyor.",
+   "summary": "Hücumda skor ve asist katkınla parlıyorsun ancak topla fazla oyalanıp top kayıplarını artırmış durumdasın.",
    "dont": [
-    "Topu ayağında fazla tutup maç başı 7.0 top kaybı seviyelerine kadar çıkma.",
-    "Dengesiz anlarda kaleyi zorlayıp kariyer şut isabetini Magician standardı olan %75'in çok gerisinde bırakma.",
-    "Baskı altındayken acele pas tercihleri yapıp son gecedeki gibi maç başı 5.5 hatalı pas uyarısı alma."
+    "Topu ayağında gereksiz tutup maç başı 6.6 seviyesine çıkan top kayıplarına davetiye çıkarma.",
+    "Şut açın netleşmeden acele vuruşlar yaparak genel şut isabetini %58 seviyesinde bırakma.",
+    "Zorlama pas açılarını zorlayıp 'başka yere pas vermeliydin' uyarısını artırma."
    ],
    "do": [
-    "Dribbling ile savunmanın dengesini bozduktan sonra topu gecikmeden boştaki takım arkadaşına çıkar.",
-    "Ceza sahasında daha soğukkanlı davranıp net vuruş açıları bularak şut kaliteni yükselt."
+    "Son 5 maçlık dar örnekte yakaladığın maç başı 1.0 gol ve 1.4 asistlik harika servisçi kimliğini koru.",
+    "Dribbling sonrası topu bir tık daha erken ayağından çıkararak hücum temposunu yükselt.",
+    "Ceza sahası içinde daha garanti şut pozisyonları arayarak şut isabetini arketip ortalaması olan %75 civarına yaklaştır."
    ],
    "keep": [
-    "Maç başı 1.3 hava topu kazanarak arketipinin %46 önünde kurduğun fiziksel üstünlüğü koru.",
-    "Son 5 maçta maç başı 1.6'ya yükselttiğin müthiş asist ve servis yapma becerini aynen sürdür."
+    "Hava toplarında maç başı 1.3 kazanımla arketip ortalamasının oldukça önündesin.",
+    "Pozisyon disiplininde maç başı 7.6 pozisyon dışı ortalamasıyla rakiplerinden daha sadıksın."
    ],
-   "night": "Son gece 13 maçta 8.0 puan ortalaması, 11 gol ve 17 asistle hücumda harikalar yarattın ama 5.3 top kaybı da göze battı.",
+   "night": "Son gece 14 maçta 11 gol, 17 asist ve 7.9 puanla harika iş çıkardın ama maç başı 5.1 top kaybı biraz can sıktı.",
    "source": "ai",
    "model": "gemini-flash-latest",
-   "hash": "021d13680ad3",
-   "n": 118,
+   "hash": "2e263a83979e",
+   "n": 119,
    "arch": "Magician",
    "pos": "Forvet",
    "nightStart": 1796506640,
-   "updated": 1796521004
+   "updated": 1796521327
   },
   "nycelia": {
-   "summary": "Son 5 maçlık dar örneklemde bile hücumda alev almış durumdasın ama genel %70 pas isabetin ve top kayıpların orta saha disiplinini biraz sarsıyor.",
+   "summary": "Bir orta sahaya göre ceza sahası çevresinde ölümcül bir bitiricisin ancak %70 pas isabetin ve topla fazla oyalanman takımı riske atıyor.",
    "dont": [
-    "Topu ayağında gereğinden fazla tutup maç başı 3.7 kez 'topu kullan' uyarısı alacak kadar oyunu yavaşlatma.",
-    "Pas isabetini aşağı çeken maç başı ortalama 4.7 başarısız ileri pası zorlamaktan kaçın.",
-    "Savunmada maç başı 4.9 kez boşa çıkan agresif hamlelerle rakibin üzerine kontrolsüz dalma."
+    "Ayağında topu çok tutup maç başı 2.3 kez 'topu kullan' uyarısı alacak kadar pas temposunu yavaşlatma.",
+    "Zorlama ileri paslarla maç başı 4.6 top kaybı üretmeyi bırakıp oyunu daha sabırlı yönlendir.",
+    "Savunmada acele edip maç başı 4.8 başarısız tackle ile arkanda boşluk bırakma."
    ],
    "do": [
-    "Topu ayağından daha hızlı çıkararak son gece 6.1'e fırlayan top kayıplarını minimuma indir.",
-    "Kıyasa göre %28 daha iyi olduğun maç başı 6.9 ara pas denemeni ceza sahası çevresinde daha kararlı kullan."
+    "Pas isabetini %70 seviyesinden yukarı çekmek için ilk temas öncesi boş arkadaşını tespit et.",
+    "Topsuz oyunda doğru alanlara deplase olarak hücumdaki yüksek skor tehdidini sürdür.",
+    "Top rakipteyken doğrudan dalmak yerine açıyı kapatıp pas aralarına odaklan."
    ],
    "keep": [
-    "Bir orta saha olarak maç başı 0.9 gol ve %82 şut isabetiyle yakaladığın harika bitiriciliği aynen sürdür.",
-    "Kendi yarı sahanda maç başı sadece 0.2 top kaybı yaparak takımını arkada hiç riske atmama alışkanlığını koru."
+    "Maç başı 0.9 gol ve %82 şut isabetiyle orta sahadan verdiğin olağanüstü skor katkısını koru.",
+    "Kendi yarı sahanda maç başı 0.2 gibi neredeyse sıfır riskle oynama disiplinine devam et."
    ],
-   "night": "Son gece çıktığın 13 maçta 21 gol, 11 asist ve 8.4 puanla resmen şov yaptın ama maç başı 6.1 top kaybı ve 3.7 'topu kullan' uyarısıyla topla biraz fazla aşk yaşadın.",
+   "night": "Son gece 14 maçta 8.2 puan, 21 gol ve 11 asistle hücumda şov yaptın fakat maç başı 5.8 top kaybı ve 3.5 'topu kullan' uyarısı topla fazla aşk yaşadığını gösteriyor.",
    "source": "ai",
    "model": "gemini-flash-latest",
-   "hash": "162d2fef8168",
-   "n": 126,
+   "hash": "7cf0a57aab5c",
+   "n": 127,
    "arch": "Magician",
    "pos": "Orta saha",
    "nightStart": 1796506640,
-   "updated": 1796521019
+   "updated": 1796521341
   },
   "rljer": {
-   "summary": "Kıyas havuzumuz 9 maçla dar olsa da Creator forvet olarak hücumda harika iş çıkarıyorsun, fakat topu ayağında fazla tutup pozisyonunu kaybetmen ritmini bozuyor.",
+   "summary": "Kıyas havuzumuz 9 maçla küçük olsa da hücumu bağlayan klas bir forvetsin, ancak topu ayağında gereksiz bekletip fazla zorluyorsun.",
    "dont": [
-    "Topu ayağında gereğinden fazla tutup maç başı 2.3 kez 'topu kullan' uyarısı alana kadar dribblingi zorlama.",
-    "Hücum bölgesini terk edip maç başı 8.8 kez pozisyon dışı kalarak takımın yerleşimini bozma.",
-    "Kapalı açılarda zorlama paslar deneyerek maç başı 6.0 kez 'başka yere pas vermeliydin' uyarısına düşme."
+    "Topu ayağında gereğinden uzun tutup 'topu kullan' uyarısı alacak kadar tempoyu düşürme.",
+    "Son gece yaptığın gibi 17.7 dribbling deneyip 3.9 top kaybına yol açacak aşırı çalımlara girme.",
+    "Zorlama pas tercihleri yaparak hücumu tüketme, daha garanti opsiyonlara yönel."
    ],
    "do": [
-    "Topu daha hızlı ayağından çıkarıp ceza sahasındaki boşluklara topsuz koşular yap.",
-    "Şut kalitene güvenip doğru açıyı bulunca vurmaktan çekinme, son gece şut isabetini %78 seviyesine çıkardın.",
-    "Hava toplarında maç başı 1.5 ortalamayla yakaladığın üstünlüğü ön direkte indirmeler yaparak kullan."
+    "Son 5 maçta 1.4 seviyesine gerileyen şut sayını eski seviyesine çekip bitirici vuruşları daha sık dene.",
+    "Hızlı pas temposuna sadık kalıp ceza sahası etrafında takım arkadaşlarını daha seri gör.",
+    "Forvet hattında yerini kaybetme, pozisyon dışı kalma sıklığını aşağıya çek."
    ],
    "keep": [
-    "İkinci asistlerde maç başı 0.3 ortalamayla hücum organizasyonunu derinden harika yönlendiriyorsun.",
-    "Son 5 maçtaki 1.0 asistlik katkınla tam bir yaratıcı forvet performansı sergiliyorsun."
+    "Maç başı 1.5 ile mevkidaşlarını geride bıraktığın hava topu üstünlüğünü sürdür.",
+    "Hücumun kilidini açan ikinci asistlerindeki (maç başı 0.3) oyun aklını aynen devam ettir."
    ],
-   "night": "Son gece 13 maçta 10 gol ve 8 asistle 7.7 ortalama puan yakalayıp tabelayı sırtladın ama 4.2 top kaybıyla sınırları biraz zorladın.",
+   "night": "Son gece şut isabetin %78'e çıksa da 3.9 top kaybı ve 8.1 pozisyon dışı kalmayla biraz fazla daldın.",
    "source": "ai",
    "model": "gemini-flash-latest",
-   "hash": "d22a0eab28e1",
-   "n": 149,
+   "hash": "0d6df812d668",
+   "n": 150,
    "arch": "Creator",
    "pos": "Forvet",
    "nightStart": 1796506640,
-   "updated": 1796521031
+   "updated": 1796521357
   }
  }
 }
